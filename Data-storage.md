@@ -1,0 +1,1 @@
+![](https://github.com/andraspiridon/DilyProjectFinal/blob/master/frontend/style/images/Captur%C4%83.PNG)
